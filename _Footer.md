@@ -1,0 +1,1 @@
+Check the content table on the right to access each category :)
