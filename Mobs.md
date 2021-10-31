@@ -27,7 +27,7 @@
 ![1](https://imgur.com/BaJfgaj.png)
 
 
-### Special Variants
+### -Special Variants
 Name: `Corny`
 ![Corny](https://imgur.com/cihl1uX.png)
 
@@ -75,7 +75,7 @@ Name: `Manchas`
 
 ## Iron Golem
 ![1](https://imgur.com/yMSBd6n.png)
-### Copper Golem
+### -Copper Golem
 Name: `Copper Golem`
 ![1](https://imgur.com/WwPRkHs.png)
 ![1](https://imgur.com/tDQH8Y6.png)
@@ -142,7 +142,7 @@ Name: `Copper Golem`
 ![1](https://imgur.com/ANaK5Ym.png)
 
 ## Wolf
-### Wild / Tamed
+### -Wild / Tamed
 ![1](https://imgur.com/m0JlsdF.png)
 ![1](https://imgur.com/QaWm0PI.png)
 ![1](https://imgur.com/cn0teIr.png)
@@ -150,7 +150,7 @@ Name: `Copper Golem`
 ![1](https://imgur.com/iY7OsZg.png)
 ![1](https://imgur.com/1LQYqLs.png)
 
-### Hostile
+### -Hostile
 ![1](https://imgur.com/oe3lNyi.png)
 ![1](https://imgur.com/G95oiTi.png)
 ![1](https://imgur.com/GQ7zM3G.png)
