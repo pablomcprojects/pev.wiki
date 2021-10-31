@@ -70,7 +70,16 @@ Name: `Manchas`
 ![1](https://imgur.com/hwdYcN5.png)
 ![1](https://imgur.com/fT2izq2.png)
 
-![1](.png)
+## Iron Golem
+![1](https://imgur.com/yMSBd6n.png)
+### Copper Golem
+Name: `Copper Golem`
+![1](https://imgur.com/WwPRkHs.png)
+![1](https://imgur.com/tDQH8Y6.png)
+![1](https://imgur.com/0b5nTKS.png)
+![1](https://imgur.com/1kTLmI2.png)
+
+## Pig https://imgur.com/rn7dNTq
 ![1](.png)
 ![1](.png)
 ![1](.png)
