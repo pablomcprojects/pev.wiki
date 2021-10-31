@@ -1,3 +1,15 @@
+Main title screen background.
+![main title](https://imgur.com/vrmRndu.png)
+
+Survival GUI.
+![survival gui](https://imgur.com/p6nhiS1.png)
+
+Boss health / raid bars.
+![boss raid bars](https://imgur.com/uWDAis2.png)
+
+Saturation and effect icons for food.
+![food gui icons](https://imgur.com/pG9MCbc.png)
+
 Cartography table, brewing stand, and stonecutter have crafting guides within their GUI.
 ![crafting guides gui](https://imgur.com/akWblKC.png)
 
