@@ -133,4 +133,48 @@ Name: `Copper Golem`
 ![1](https://imgur.com/JmO1Ot2.png)
 ![1](https://imgur.com/dMdxF6e.png)
 
-![1](.png)
+## Squid
+![1](https://imgur.com/X3Qb8CI.png)
+![1](https://imgur.com/icMhj4B.png)
+![1](https://imgur.com/09Wi17q.png)
+![1](https://imgur.com/Ds5FUkh.png)
+![1](https://imgur.com/javICl7.png)
+![1](https://imgur.com/ANaK5Ym.png)
+
+## Wolf
+### Wild / Tamed
+![1](https://imgur.com/m0JlsdF.png)
+![1](https://imgur.com/QaWm0PI.png)
+![1](https://imgur.com/cn0teIr.png)
+![1](https://imgur.com/PwcVcX2.png)
+![1](https://imgur.com/iY7OsZg.png)
+![1](https://imgur.com/1LQYqLs.png)
+
+### Hostile
+![1](https://imgur.com/oe3lNyi.png)
+![1](https://imgur.com/G95oiTi.png)
+![1](https://imgur.com/GQ7zM3G.png)
+![1](https://imgur.com/Q2XMxto.png)
+![1](https://imgur.com/tv2LrVj.png)
+![1](https://imgur.com/t2dtFtK.png)
+
+## Zombie
+![1](https://imgur.com/vAClZ4a.png)
+![1](https://imgur.com/SiWv0qp.png)
+![1](https://imgur.com/rBYXA0l.png)
+![1](https://imgur.com/FNN6UXC.png)
+![1](https://imgur.com/4wbB3MO.png)
+![1](https://imgur.com/6SdbCx7.png)
+![1](https://imgur.com/yvkkK1q.png)
+![1](https://imgur.com/HVSNe9s.png)
+![1](https://imgur.com/53itwXP.png)
+![1](https://imgur.com/ga9C8cY.png)
+![1](https://imgur.com/wK4ZE6j.png)
+![1](https://imgur.com/nAQr8D4.png)
+![1](https://imgur.com/QkXdfvk.png)
+![1](https://imgur.com/n2ZVt1b.png)
+![1](https://imgur.com/O7aBePa.png)
+
+## Dolphin
+![1](https://imgur.com/vBFgywl.png)
+![1](https://imgur.com/1lK9o8a.png)
