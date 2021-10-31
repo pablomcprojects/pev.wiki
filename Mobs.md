@@ -1,39 +1,42 @@
 ## Bee
-![bee](https://imgur.com/Xs0RgZW.png)
+![bee](https://imgur.com/6FJ7pz4.png)
 
 ## Cat
-![cat1](https://imgur.com/nvNpkhc.png)
-![cat2](https://imgur.com/5PfoufQ.png)
-![cat1](https://imgur.com/L5U1O8H.png)
-![cat2](https://imgur.com/lXTNq8F.png)
-![cat1](https://imgur.com/jSZ2WG3.png)
-![cat2](https://imgur.com/qJ8MzCr.png)
-![cat1](https://imgur.com/RN3CnC0.png)
-![cat2](https://imgur.com/PkTJ3Pq.png)
-![cat1](https://imgur.com/pTdNZnk.png)
-![cat2](https://imgur.com/zopQX8x.png)
-![cat1](https://imgur.com/mJjnHCj.png)
-![cat2](https://imgur.com/ks98oeO.png)
-![cat1](https://imgur.com/DyaKUxm.png)
-![cat2](https://imgur.com/3DNkl2a.png)
-![cat1](https://imgur.com/jFi1w7c.png)
-![cat2](https://imgur.com/9seVflr.png)
-![cat1](https://imgur.com/LNmZc1j.png)
-![cat2](https://imgur.com/lXxXP4A.png)
-![cat1](https://imgur.com/6MZAcih.png)
-![cat2](https://imgur.com/YAWll09.png)
-![cat1](https://imgur.com/A3RbeWW.png)
-![cat2](https://imgur.com/PkkOOQO.png)
+![1](https://imgur.com/zpyEThj.png)
+![1](https://imgur.com/Fmuaia2.png)
+![1](https://imgur.com/0q55LmW.png)
+![1](https://imgur.com/CzJbGdt.png)
+![1](https://imgur.com/dIFNXUd.png)
+![1](https://imgur.com/oAwDTas.png)
+![1](https://imgur.com/WarDidu.png)
+![1](https://imgur.com/0Jnffet.png)
+![1](https://imgur.com/4OkWtT5.png)
+![1](https://imgur.com/PFt9mSJ.png)
+![1](https://imgur.com/jt9PVMw.png)
+
+![1](https://imgur.com/JoNs4VV.png)
+![1](https://imgur.com/HAEQtKV.png)
+![1](https://imgur.com/0m3lw9Q.png)
+![1](https://imgur.com/EK0MlAX.png)
+![1](https://imgur.com/1ioOi24.png)
+![1](https://imgur.com/fR7amE2.png)
+![1](https://imgur.com/hjCQLDu.png)
+![1](https://imgur.com/6BkWE4J.png)
+![1](https://imgur.com/MEaSIM4.png)
+![1](https://imgur.com/SBKrDm3.png)
+![1](https://imgur.com/BaJfgaj.png)
+
+
 ### Special Variants
 Name: `Corny`
-![Corny](https://imgur.com/8iRktmw.png)
+![Corny](https://imgur.com/cihl1uX.png)
 
 Name: `Chipie`
-![Chipie](https://imgur.com/dWuBqge.png)
+![Chipie](https://imgur.com/uwib8QF.png)
 
 Name: `Manchas`
-![Manchas](https://imgur.com/7oIKYbX.png)
-> sorry I didn't add all pets :c
+![Manchas](https://imgur.com/sEIGY4a.png)
+> sorry I didn't get to add all of your pets :c
 
 ## Cave Spider
 ![cave spider1](https://imgur.com/KMZ0zxx.png)
@@ -79,7 +82,55 @@ Name: `Copper Golem`
 ![1](https://imgur.com/0b5nTKS.png)
 ![1](https://imgur.com/1kTLmI2.png)
 
-## Pig https://imgur.com/rn7dNTq
-![1](.png)
-![1](.png)
+## Pig
+![1](https://imgur.com/rn7dNTq.png)
+![1](https://imgur.com/Mf5lEeV.png)
+![1](https://imgur.com/OOGGOdy.png)
+![1](https://imgur.com/FAFQnmJ.png)
+![1](https://imgur.com/lGzlTsW.png)
+![1](https://imgur.com/WfKjxhB.png)
+![1](https://imgur.com/9ZdyGME.png)
+![1](https://imgur.com/GImpwFr.png)
+![1](https://imgur.com/trCw5rE.png)
+![1](https://imgur.com/ADqd7rA.png)
+![1](https://imgur.com/gfuuhyq.png)
+![1](https://imgur.com/PPvY6Xx.png)
+![1](https://imgur.com/3c6TOuZ.png)
+
+## Sheep
+> No screenshots yet...
+
+## Skeleton
+![1](https://imgur.com/8QkSeFE.png)
+![1](https://imgur.com/6QwNdJv.png)
+![1](https://imgur.com/6MQMOyp.png)
+![1](https://imgur.com/uXVulf5.png)
+![1](https://imgur.com/2ZqELqq.png)
+![1](https://imgur.com/24XvxBH.png)
+![1](https://imgur.com/cKzQUoi.png)
+![1](https://imgur.com/WiJNOxB.png)
+![1](https://imgur.com/TfCEQHE.png)
+![1](https://imgur.com/s9wF9ZY.png)
+
+## Spider
+![1](https://imgur.com/Xp8Yhjo.png)
+![1](https://imgur.com/01dFQnX.png)
+![1](https://imgur.com/iPzZOJ0.png)
+![1](https://imgur.com/XH3pNLz.png)
+![1](https://imgur.com/H087v24.png)
+![1](https://imgur.com/PCoV7G8.png)
+![1](https://imgur.com/MZz0SwO.png)
+![1](https://imgur.com/k6jb8M2.png)
+![1](https://imgur.com/s9omtDm.png)
+![1](https://imgur.com/fid3QA8.png)
+![1](https://imgur.com/sYltoUb.png)
+![1](https://imgur.com/cF2X5uj.png)
+![1](https://imgur.com/GgKG0yA.png)
+![1](https://imgur.com/MTRhmyM.png)
+![1](https://imgur.com/1zF0i2I.png)
+![1](https://imgur.com/RC6xTNQ.png)
+![1](https://imgur.com/jt0ZdH4.png)
+![1](https://imgur.com/JmO1Ot2.png)
+![1](https://imgur.com/dMdxF6e.png)
+
 ![1](.png)
