@@ -1,3 +1,6 @@
+## Plants
+![1](https://imgur.com/4o3KHKZ.png)
+
 ## Natural Overlays
 Some natural blocks have overlay over blocks around them
 ![1](https://imgur.com/0wkeoJH.png)
