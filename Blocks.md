@@ -1,3 +1,7 @@
+## Natural Overlays
+Some natural blocks have overlay over blocks around them
+![1](https://imgur.com/0wkeoJH.png)
+
 ## Wood Floor Patterns
 Stack two slabs on top of eachother to display
 ![1](https://imgur.com/pHMpDSP.png)
