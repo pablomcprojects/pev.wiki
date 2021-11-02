@@ -7,6 +7,11 @@
 ![1](https://imgur.com/STQj6m4.png)&emsp;
 ![1](https://imgur.com/fNVmOFB.png)
 
+## Cauldron
+![1](https://imgur.com/ItyCLq5.png)&emsp;![1](https://imgur.com/pXwP6m9.png)<br>
+![1](https://imgur.com/81lv7gz.png)&emsp;![1](https://imgur.com/Y0TAb5L.png)&emsp;![1](https://imgur.com/94dzzCq.png)<br>
+![1](https://imgur.com/9wcwe8Y.png)&emsp;![1](.png)&emsp;![1](.png)
+
 ## Brewing Stand
 ![1](https://imgur.com/TwCgHjQ.png)&emsp;
 ![1](https://imgur.com/AwkaJMY.png)
