@@ -1,5 +1,13 @@
+## Brewing Stand
+![1](https://imgur.com/TwCgHjQ.png)&emsp;
+![1](https://imgur.com/AwkaJMY.png)
+
+## Mushrooms
+![1](https://imgur.com/oP3ePxQ.png)&emsp;
+![1](https://imgur.com/EtIiYrz.png)
+
 ## Beehive
-![1](https://imgur.com/h79WzQA.png)
+![1](https://imgur.com/h79WzQA.png)&emsp;
 ![1](https://imgur.com/dRPGKCD.png)
 
 ## Blast Furnace
