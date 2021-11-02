@@ -1,4 +1,26 @@
 ## Crops
+`Cocoa Beans`<br>
+![1](https://imgur.com/sok1cK2.png)&emsp;
+![1](https://imgur.com/lzBOhUd.png)&emsp;
+![1](https://imgur.com/gdXxWnJ.png)
+
+`Sweet Berry Bushes`<br>
+![1](https://imgur.com/VqSD0fo.png)&emsp;
+![1](https://imgur.com/A83XCcV.png)&emsp;
+![1](https://imgur.com/saRzWjx.png)&emsp;
+![1](https://imgur.com/58flL72.png)
+
+`Potatoes`<br>
+![1](https://imgur.com/69qrnJD.png)&emsp;
+![1](https://imgur.com/Z3G6qbX.png)&emsp;
+![1](https://imgur.com/GGz77gL.png)&emsp;
+![1](https://imgur.com/bIcGISN.png)
+
+`Nether Warts`<br>
+![1](https://imgur.com/s30lnHE.png)&emsp;
+![1](https://imgur.com/WDWc05u.png)&emsp;
+![1](https://imgur.com/8qs8i1x.png)
+
 `Beetroots`<br>
 ![1](https://imgur.com/hxxz7YM.png)&emsp;
 ![1](https://imgur.com/6DLOcDe.png)&emsp;
@@ -10,20 +32,6 @@
 ![1](https://imgur.com/ey3Ai1Q.png)&emsp;
 ![1](https://imgur.com/0OTzgtZ.png)&emsp;
 ![1](https://imgur.com/Ocqdw60.png)
-
-`Potatoes`<br>
-![1](https://imgur.com/69qrnJD.png)&emsp;
-![1](https://imgur.com/Z3G6qbX.png)&emsp;
-![1](https://imgur.com/GGz77gL.png)&emsp;
-![1](https://imgur.com/bIcGISN.png)&emsp;
-
-`Cocoa Beans`<br>
-![1](https://imgur.com/sok1cK2.png)&emsp;
-![1](https://imgur.com/lzBOhUd.png)&emsp;
-![1](https://imgur.com/gdXxWnJ.png)
-
-`Wheat`<br>
-![1](.png)&emsp;
 
 ## Beehive
 ![1](https://imgur.com/h79WzQA.png)
