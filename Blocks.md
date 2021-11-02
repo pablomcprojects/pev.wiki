@@ -1,3 +1,6 @@
+## Connected Blocks
+![1](https://imgur.com/GsfCt61.png)
+
 ## Plants
 Grass changes color and texture depending on the biome, cactus can be any height
 ![1](https://imgur.com/4o3KHKZ.png)
