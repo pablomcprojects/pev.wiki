@@ -51,7 +51,13 @@
 ![1](https://imgur.com/TwCgHjQ.png)&emsp;
 ![1](https://imgur.com/AwkaJMY.png)
 
-## Cartography
+## Enchanthing Table
+![1](https://imgur.com/uq05vyw.png)
+
+## Crafting Table
+![1](https://imgur.com/bO51nl5.png)
+
+## Cartography Table
 ![1](https://imgur.com/MZxGson.png)&emsp;
 ![1](https://imgur.com/4zYci5r.png)
 
