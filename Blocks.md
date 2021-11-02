@@ -1,3 +1,6 @@
+## Doors, Fences, Plates, Trapdoors & Saplings 
+![1](https://imgur.com/rQ2mFvf.png)
+
 ## Barrels
 Rename as:
 `Spruce Barrel`, `Birch Barrel`, `Jungle Barrel`, `Acacia Barrel`, `Dark Oak Barrel`, `Crimson Barrel` or `Warped Barrel`
