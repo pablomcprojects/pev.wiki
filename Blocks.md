@@ -1,5 +1,37 @@
+## Crops
+`Beetroots`<br>
+![1](https://imgur.com/hxxz7YM.png)&emsp;
+![1](https://imgur.com/6DLOcDe.png)&emsp;
+![1](https://imgur.com/uPD1yCT.png)&emsp;
+![1](https://imgur.com/5thwmGe.png)
+
+`Carrots`<br>
+![1](https://imgur.com/1HXXHtp.png)&emsp;
+![1](https://imgur.com/ey3Ai1Q.png)&emsp;
+![1](https://imgur.com/0OTzgtZ.png)&emsp;
+![1](https://imgur.com/Ocqdw60.png)
+
+`Potatoes`<br>
+![1](https://imgur.com/69qrnJD.png)&emsp;
+![1](https://imgur.com/Z3G6qbX.png)&emsp;
+![1](https://imgur.com/GGz77gL.png)&emsp;
+![1](https://imgur.com/bIcGISN.png)&emsp;
+
+`Cocoa Beans`<br>
+![1](https://imgur.com/sok1cK2.png)&emsp;
+![1](https://imgur.com/lzBOhUd.png)&emsp;
+![1](https://imgur.com/gdXxWnJ.png)
+
+`Wheat`<br>
+![1](.png)&emsp;
+
+## Beehive
+![1](https://imgur.com/h79WzQA.png)
+![1](https://imgur.com/dRPGKCD.png)
+
 ## Amethyst Clusters
-![1](https://imgur.com/dLARckD.png)&nbsp;![1](https://imgur.com/rJtjCAk.png)&nbsp;![1](https://imgur.com/6mAIZrb.png)&nbsp;![1](https://imgur.com/CqRJ5n9.png)
+![1](https://imgur.com/dLARckD.png)&nbsp;![1](https://imgur.com/rJtjCAk.png)&nbsp;
+![1](https://imgur.com/6mAIZrb.png)&nbsp;![1](https://imgur.com/CqRJ5n9.png)
 
 ## Rails & Minecart
 ![1](https://imgur.com/MlOtbc3.png)
