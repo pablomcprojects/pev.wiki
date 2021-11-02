@@ -1,3 +1,35 @@
+## Redstone
+`Redstone Torch`<br>
+![1](https://imgur.com/ct8wT4W.png)&emsp;![1](https://imgur.com/2opdzf7.png)
+
+`Hopper`<br>
+![1](https://imgur.com/i41EXna.png)
+
+`Dispenser`<br>
+![1](https://imgur.com/sNXvV3h.png)
+
+`Dropper`<br>
+![1](https://imgur.com/omJeOwF.png)
+
+`Daylight Detector`<br>
+![1](https://imgur.com/uylpcnD.png)&emsp;![1](https://imgur.com/6AV4jjc.png)
+
+`Observer`<br>
+![1](https://imgur.com/nlnYVRl.png)&emsp;![1](https://imgur.com/uXwDyJ7.png)
+
+`Redstone Lamp`<br>
+![1](https://imgur.com/Marohgn.png)&emsp;![1](https://imgur.com/ce0FWvo.png)
+
+`Repeater`<br>
+![1](https://imgur.com/epB3ncm.png)&emsp;![1](https://imgur.com/Jo3WuvP.png)&emsp;![1](https://imgur.com/0xvgAY4.png)<br>
+![1](https://imgur.com/0lKdqhF.png)&emsp;![1](https://imgur.com/Dn1B8BA.png)&emsp;![1](https://imgur.com/h0odZRx.png)<br>
+![1](https://imgur.com/aVUBDlH.png)&emsp;![1](https://imgur.com/Buns4lx.png)&emsp;![1](https://imgur.com/ukL07Ic.png)<br>
+![1](https://imgur.com/Uqjijc7.png)&emsp;![1](https://imgur.com/99CnCzT.png)&emsp;![1](https://imgur.com/ou0agAZ.png)<br>
+
+`Comparator`<br>
+![1](https://imgur.com/ebxcuij.png)&emsp;![1](https://imgur.com/oOIwe3W.png)&emsp;&emsp;
+![1](https://imgur.com/NXs1iOY.png)&emsp;![1](https://imgur.com/jmkqaVk.png)<br>
+
 ## Cake
 ![1](https://imgur.com/dVXgGIa.png)&emsp;
 ![1](https://imgur.com/6nAdFFm.png)&emsp;
@@ -7,10 +39,13 @@
 ![1](https://imgur.com/STQj6m4.png)&emsp;
 ![1](https://imgur.com/fNVmOFB.png)
 
+## Chain
+![1](https://imgur.com/sBOtqen.png)
+
 ## Cauldron
 ![1](https://imgur.com/ItyCLq5.png)&emsp;![1](https://imgur.com/pXwP6m9.png)<br>
 ![1](https://imgur.com/81lv7gz.png)&emsp;![1](https://imgur.com/Y0TAb5L.png)&emsp;![1](https://imgur.com/94dzzCq.png)<br>
-![1](https://imgur.com/9wcwe8Y.png)&emsp;![1](.png)&emsp;![1](.png)
+![1](https://imgur.com/9wcwe8Y.png)&emsp;![1](https://imgur.com/s2RzwD4.png)&emsp;![1](https://imgur.com/pbMNXSX.png)
 
 ## Brewing Stand
 ![1](https://imgur.com/TwCgHjQ.png)&emsp;
