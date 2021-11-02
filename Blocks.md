@@ -11,9 +11,9 @@
 ![1](https://imgur.com/TwCgHjQ.png)&emsp;
 ![1](https://imgur.com/AwkaJMY.png)
 
-## Mushrooms
-![1](https://imgur.com/oP3ePxQ.png)&emsp;
-![1](https://imgur.com/EtIiYrz.png)
+## Cartography
+![1](https://imgur.com/MZxGson.png)&emsp;
+![1](https://imgur.com/4zYci5r.png)
 
 ## Beehive
 ![1](https://imgur.com/h79WzQA.png)&emsp;
@@ -24,6 +24,11 @@
 ![1](https://imgur.com/AsSvJ8U.png)
 
 ## Crops
+
+`Mushrooms`<br>
+![1](https://imgur.com/oP3ePxQ.png)&emsp;
+![1](https://imgur.com/EtIiYrz.png)
+
 `Cocoa Beans`<br>
 ![1](https://imgur.com/sok1cK2.png)&emsp;
 ![1](https://imgur.com/lzBOhUd.png)&emsp;
