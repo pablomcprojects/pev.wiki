@@ -1,3 +1,8 @@
+## Barrels
+Rename as:
+`Spruce Barrel`, `Birch Barrel`, `Jungle Barrel`, `Acacia Barrel`, `Dark Oak Barrel`, `Crimson Barrel` or `Warped Barrel`
+![1](https://imgur.com/GhCb7nP.png)
+
 ## Bookshelves
 ![1](https://imgur.com/VMTrdlx.png)
 
