@@ -1,3 +1,11 @@
+## Beehive
+![1](https://imgur.com/h79WzQA.png)
+![1](https://imgur.com/dRPGKCD.png)
+
+## Blast Furnace
+![1](https://imgur.com/TkpxFZS.png)&emsp;
+![1](https://imgur.com/AsSvJ8U.png)
+
 ## Crops
 `Cocoa Beans`<br>
 ![1](https://imgur.com/sok1cK2.png)&emsp;
@@ -32,10 +40,6 @@
 ![1](https://imgur.com/ey3Ai1Q.png)&emsp;
 ![1](https://imgur.com/0OTzgtZ.png)&emsp;
 ![1](https://imgur.com/Ocqdw60.png)
-
-## Beehive
-![1](https://imgur.com/h79WzQA.png)
-![1](https://imgur.com/dRPGKCD.png)
 
 ## Amethyst Clusters
 ![1](https://imgur.com/dLARckD.png)&nbsp;![1](https://imgur.com/rJtjCAk.png)&nbsp;
