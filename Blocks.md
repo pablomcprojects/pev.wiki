@@ -24,6 +24,8 @@
 ![1](https://imgur.com/AsSvJ8U.png)
 
 ## Crops
+`Melon`<br>
+![1](https://imgur.com/0YHwxa9.png)
 
 `Mushrooms`<br>
 ![1](https://imgur.com/oP3ePxQ.png)&emsp;
@@ -50,6 +52,11 @@
 ![1](https://imgur.com/s30lnHE.png)&emsp;
 ![1](https://imgur.com/WDWc05u.png)&emsp;
 ![1](https://imgur.com/8qs8i1x.png)
+
+`Pumpkin`<br>
+![1](https://imgur.com/oyQVLkh.png)
+![1](https://imgur.com/uxOZn96.png)
+![1](https://imgur.com/EzagzQZ.png)
 
 `Beetroots`<br>
 ![1](https://imgur.com/hxxz7YM.png)&emsp;
