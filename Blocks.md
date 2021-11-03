@@ -51,25 +51,38 @@
 ![1](https://imgur.com/TwCgHjQ.png)&emsp;
 ![1](https://imgur.com/AwkaJMY.png)
 
-## Enchanthing Table
-![1](https://imgur.com/uq05vyw.png)
+## End Portal Frame
+![1](https://imgur.com/Canqm0L.png)&emsp;![1](https://imgur.com/IwSpNtx.png)
 
-## Crafting Table
-![1](https://imgur.com/bO51nl5.png)
+## Respawn Anchor
+![1](https://imgur.com/J8RQYW0.png)&emsp;![1](https://imgur.com/N67OAee.png)&emsp;![1](https://imgur.com/ZNcLris.png)&emsp;
+![1](https://imgur.com/5MfRgjk.png)&emsp;![1](https://imgur.com/hzHUsBz.png)
 
-## Cartography Table
-![1](https://imgur.com/MZxGson.png)&emsp;
-![1](https://imgur.com/4zYci5r.png)
+## Work Stations
+![1](https://imgur.com/bO51nl5.png)&emsp;&emsp;![1](https://imgur.com/MZxGson.png)&emsp;&emsp;
+![1](https://imgur.com/U1tAfDY.png)&emsp;&emsp;![1](https://imgur.com/uq05vyw.png)&emsp;&emsp;
+![1](https://imgur.com/0TWhTvZ.png)&emsp;&emsp;![1](https://imgur.com/AAojYFW.png)<br>
+![1](https://imgur.com/TkpxFZS.png)&emsp;![1](https://imgur.com/AsSvJ8U.png)<br>
+![1](https://imgur.com/UaU5dev.png)&emsp;![1](https://imgur.com/vVWSoaD.png)<br>
+![1](https://imgur.com/Znm2G3f.png)&emsp;![1](https://imgur.com/QW3K6p1.png)<br>
 
 ## Beehive
 ![1](https://imgur.com/h79WzQA.png)&emsp;
 ![1](https://imgur.com/dRPGKCD.png)
 
-## Blast Furnace
-![1](https://imgur.com/TkpxFZS.png)&emsp;
-![1](https://imgur.com/AsSvJ8U.png)
+## Lanterns
+![1](https://imgur.com/6lgkAgL.png)&emsp;![1](https://imgur.com/V90JDTu.png)
 
-## Crops
+## Ladder
+![1](https://imgur.com/t1Or7Gz.png)
+
+## Lodestone
+![1](https://imgur.com/PX5xWpD.png)
+
+## Jukebox
+![1](https://imgur.com/zVTJwOW.png)
+
+## Crops & Farmland
 `Melon`<br>
 ![1](https://imgur.com/0YHwxa9.png)
 
@@ -81,6 +94,9 @@
 ![1](https://imgur.com/sok1cK2.png)&emsp;
 ![1](https://imgur.com/lzBOhUd.png)&emsp;
 ![1](https://imgur.com/gdXxWnJ.png)
+
+`Farmland` <br>
+![1](https://imgur.com/SH5GwUN.png)&emsp;![1](https://imgur.com/60wPS0r.png)
 
 `Sweet Berry Bushes`<br>
 ![1](https://imgur.com/VqSD0fo.png)&emsp;
@@ -115,6 +131,9 @@
 ![1](https://imgur.com/ey3Ai1Q.png)&emsp;
 ![1](https://imgur.com/0OTzgtZ.png)&emsp;
 ![1](https://imgur.com/Ocqdw60.png)
+
+## Pointed Dripstone
+![1](https://imgur.com/i74VY9I.png)
 
 ## Amethyst Clusters
 ![1](https://imgur.com/dLARckD.png)&nbsp;![1](https://imgur.com/rJtjCAk.png)&nbsp;
