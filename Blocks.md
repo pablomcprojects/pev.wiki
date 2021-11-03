@@ -1,3 +1,6 @@
+## Torch & Soul Torch
+![1](https://imgur.com/wqSlomT.png)&emsp;![1](https://imgur.com/xyklvO1.png)
+
 ## Redstone
 `Redstone Torch`<br>
 ![1](https://imgur.com/ct8wT4W.png)&emsp;![1](https://imgur.com/2opdzf7.png)
@@ -61,7 +64,8 @@
 ## Work Stations
 ![1](https://imgur.com/bO51nl5.png)&emsp;&emsp;![1](https://imgur.com/MZxGson.png)&emsp;&emsp;
 ![1](https://imgur.com/U1tAfDY.png)&emsp;&emsp;![1](https://imgur.com/uq05vyw.png)&emsp;&emsp;
-![1](https://imgur.com/0TWhTvZ.png)&emsp;&emsp;![1](https://imgur.com/AAojYFW.png)<br>
+![1](https://imgur.com/0TWhTvZ.png)&emsp;&emsp;![1](https://imgur.com/AAojYFW.png)&emsp;&emsp;
+![1](https://imgur.com/gW9Bdlo.png)&emsp;&emsp;![1](https://imgur.com/Ga3ZvMI.png)<br>
 ![1](https://imgur.com/TkpxFZS.png)&emsp;![1](https://imgur.com/AsSvJ8U.png)<br>
 ![1](https://imgur.com/UaU5dev.png)&emsp;![1](https://imgur.com/vVWSoaD.png)<br>
 ![1](https://imgur.com/Znm2G3f.png)&emsp;![1](https://imgur.com/QW3K6p1.png)<br>
@@ -83,6 +87,9 @@
 ![1](https://imgur.com/zVTJwOW.png)
 
 ## Crops & Farmland
+`Sugar Cane`<br>
+![1](https://imgur.com/TIOEz5F.png)
+
 `Melon`<br>
 ![1](https://imgur.com/0YHwxa9.png)
 
