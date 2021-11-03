@@ -1,1 +1,1 @@
-### ^ Use the menu above to navigate through ^
+### ^ Use the menu above ^
